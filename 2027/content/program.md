@@ -1,7 +1,7 @@
 ---
 title: "Schedule"
 ---
-{{< section id="program" eyebrow="Conference programme" heading="Three days · 13–15 October 2027" >}}
+{{< section id="program" eyebrow="Conference programme" heading="Three days" >}}
 
 Details to be announced.
 

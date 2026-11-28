@@ -33,7 +33,7 @@
   note: At least one author per paper must [register](registration.html).
 
 - label: Conference opens
-  date: 13–15 October 2027
+  conference: true
   due: "2027-10-15"
   variant: primary
   note: Three-day programme starts in Sarajevo.

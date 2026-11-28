@@ -9,7 +9,7 @@
     {{ $c := hugo.Data.conference }}
     {{ $p := partial "rel-prefix.html" . }}
     {{ $title := cond .IsHome (printf "%s · %s" .Site.Title $c.dates) (printf "%s · %s" .Title .Site.Title) }}
-    {{ $description := .Description | default $c.description }}
+    {{ $description := .Description | default (printf "%s %s. %s, %s." $c.editionLabel $c.name $c.dates $c.city) }}
     {{ $image := printf "%s/images/og-2027.jpg" (strings.TrimSuffix "/" .Site.BaseURL) }}
 
     <title>{{ $title }}</title>
