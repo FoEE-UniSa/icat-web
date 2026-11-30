@@ -7,26 +7,22 @@ groups:
     affiliation: Academy of Sciences and Arts of Bosnia and Herzegovina / International University of Sarajevo, BiH
 - heading: General Chairs
   members:
-  - name: Čedomir Stefanović
-    affiliation: Aalborg University, Denmark
-  - name: Predrag Spasojevic
-    affiliation: Rutgers University, USA
   - name: Darijo Raca
     affiliation: University of Sarajevo, BiH
+  - name: Haris Gačanin
+    affiliation: RWTH Aachen University, Germany
+  - name: Cormac J. Sreenan
+    affiliation: University College Cork, Ireland
 - heading: Technical Programme Chairs
   members:
-  - name: Haris Gacanin
-    affiliation: RWTH Aachen, Germany
   - name: Haris Vikalo
     affiliation: University of Texas, USA
   - name: Mirsad Cosovic
     affiliation: University of Sarajevo, BiH
-- heading: Publications Chairs
+- heading: Publications Chair
   members:
-  - name: Merim Dzaferagic
-    affiliation: Trinity College Dublin, Ireland
-  - name: Sead Delalic
-    affiliation: University of Sarajevo, BiH
+  - name: Ahmed H. Zahran
+    affiliation: University College Cork, Ireland
 - heading: Finance Chair
   members:
   - name: Senad Huseinbegovic
