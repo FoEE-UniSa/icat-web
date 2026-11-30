@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 # How many items of each kind the home page shows.
 [params.home]
-  keynotes = 3
+  keynotes = 6
   news = 5
   deadlines = 6
 
