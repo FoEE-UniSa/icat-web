@@ -34,6 +34,6 @@
 
 - label: Conference opens
   conference: true
-  due: "2027-10-15"
+  due: "2027-10-05"
   variant: primary
   note: Three-day programme starts in Sarajevo.
