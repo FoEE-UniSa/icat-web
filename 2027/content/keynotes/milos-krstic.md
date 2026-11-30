@@ -1,8 +1,8 @@
 ---
 title: Miloš Krstić
 name: Miloš Krstić
-role: Professor
-affiliation: IHP – Leibniz Institute for High Performance Microelectronics and University of Potsdam, Germany
+role: Department Head, System Architectures
+affiliation: IHP – Leibniz Institute for High Performance Microelectronics, Germany
 weight: 5
 ---
 
