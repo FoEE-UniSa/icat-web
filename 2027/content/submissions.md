@@ -22,7 +22,7 @@ Authors are expected to submit only their own original work that is not currentl
 
 ## Camera-Ready Manuscript Submission
 
-Final versions of accepted papers must be uploaded to the conference submission system ([EDAS](https://edas.info/)) for inclusion in the conference proceedings and to be submitted to IEEE Xplore®. **The deadline is [August 2027](dates.html) (hard deadline).**
+Final versions of accepted papers must be uploaded to the conference submission system ([EDAS](https://edas.info/)) for inclusion in the conference proceedings and to be submitted to IEEE Xplore®. **The deadline is [September 1, 2027](dates.html) (hard deadline).**
 
 IEEE maintains strict formatting standards for all manuscripts published in the IEEE Xplore® Digital Library.
 
