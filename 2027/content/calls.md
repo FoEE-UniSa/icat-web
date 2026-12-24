@@ -1,7 +1,7 @@
 ---
 title: "Call for Papers"
 ---
-{{< section id="calls" eyebrow="Submit your work" heading="Call for Papers" lede="ICAT 2027 invites original, completed and unpublished work across the conference's four tracks. All accepted papers go to IEEE Xplore®." >}}
+{{< section id="calls" eyebrow="Submit your work" heading="Call for Papers" lede="ICAT 2027 invites original, completed and unpublished work across the conference's four tracks. Accepted papers are submitted for inclusion into IEEE Xplore®, subject to meeting IEEE Xplore's scope and quality requirements." >}}
 
 ## Topics of interest
 
