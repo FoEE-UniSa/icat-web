@@ -2,9 +2,9 @@
 # the grid adapts to the number of entries.
 - value: "50+"
   label: "years of ICAT"
-- value: "200+"
-  label: "participants"
-- value: "80+"
+- value: "70+"
+  label: "participants per edition"
+- value: "30+"
   label: "papers per edition"
 - value: "4"
   label: "technical tracks"
